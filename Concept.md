@@ -14,11 +14,11 @@ Use cards to build defense building, spawner buildings and spell cards to influe
 2. Lower order cards can be used to cast spells, buff units/towers, upgrade buildings.
 
 ### Higher order
-- Sword card
-Spawner: footman
-Commander: sword master
-Spell: damage buff
-Tower: guardian
+> Sword card
+- Spawner: footman
+- Commander: sword master
+- Spell: damage buff
+- Tower: guardian
 
 ### Lower order
 - Upgrade card
